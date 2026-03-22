@@ -1,2 +1,2 @@
 # MINE-DEV-93
-I am new on GIT 
+I am new GIT USER
